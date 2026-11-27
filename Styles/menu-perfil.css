@@ -1,0 +1,121 @@
+/*
+Descricao: Situação de Aprendizagem 01 
+nome_arquivo: Styles
+nome_exercicio: Criação loja virtual
+nome_aluno: Junio Henrique
+email_aluno: junio.henrique@aluno.cps.sp.gov.br
+turma: WEBI-ISW028-A
+*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    background-color:white;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.cabecalho {
+    width: 100%;  
+    background-color: rgb(231, 216, 189);
+}
+
+.logo img {
+    height: 68px;
+    margin-left: 40px;
+}
+
+
+.container {
+    margin-top: 100px;
+    display: flex;
+    width: 850px;
+    height: 450px;
+    border-radius: 10px;
+}
+
+
+.login  {
+    flex: 1; 
+    padding: 40px;
+    justify-content: center;
+}
+
+.form-group {
+    margin-bottom: 6px;
+    padding-top: 20px;
+}
+
+.form-group input {
+        padding: 12px;
+        border: 1px solid ;
+        border-radius: 6px;
+        font-size: 14px;
+        outline: none;
+        width: 280px;
+    }
+
+.login input {
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.form-group input:focus {
+    border: 2px solid rgb(140, 33, 33);
+}
+
+button {
+    padding: 12px;
+    width: 280px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+}
+
+.login button {
+    margin-top: 60px;
+}
+
+button:hover {
+    background-color: rgb(56, 55, 55);
+}
+
+
+.cadastro {
+    padding: 40px;
+    width: 50%;
+}
+
+.cadastro button {
+    margin-top: 50px;
+}
+
+.container h1  {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+}
+
+.cadastro h2 {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+}
+
+.rodape {
+    margin-top: auto;
+    padding: 20px;
+    text-align: center;
+    background-color: #222;
+    color: #fff;
+    font-size: 13px;
+}

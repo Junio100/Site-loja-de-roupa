@@ -1,0 +1,93 @@
+<!--
+Descricao: Situação de Aprendizagem 01 
+nome_arquivo: Styles
+nome_exercicio: Criação loja virtual - Página de Perfil
+nome_aluno: Junio Henrique
+email_aluno: junio.henrique@aluno.cps.sp.gov.br
+turma: WEBI-ISW028-A
+-->
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./img/Logo.png">
+    <title>Meu Perfil - Styles</title>
+    <link rel="stylesheet" href="perfil.css">
+</head>
+
+ <header class="cabecalho">
+            
+        <a href="/" class="logo">
+            <img src="/img/Logo.png" alt="Logo Styles">
+        </a>
+      
+        <div class="icones">  
+
+        <form class="pesquisa" action="/buscar"> 
+
+            <input type="search" placeholder="O que você está procurando?" aria-label="campo de pesquisa" required>
+            <button type="submit" aria-label="Pesquisar">  
+                <img src="/img/Lupa.png" alt="Pesquisar">
+            </button>
+        </form>
+              
+            <a href="#" aria-label="Favoritos">
+            <img src="/img/Favoritos.png" alt="Favoritos" alt="Favoritos">
+            </a>
+
+            <a href="#" aria-label="Sacola">
+            <img src="/img/Sacola.png" alt="Sacola" alt="Sacola">
+            </a>
+
+            <a href="/menu-perfil.html" aria-label="Login">
+            <img src="/img/Login.png" alt="Login" alt="Login">
+            </a>
+        </div>
+    </header>
+
+    <main class="perfil-container">
+
+        <div class="foto-upload">
+           <label for="foto-perfil" class="foto-circle">
+            <img id="preview-imagem" src="" alt="foto de perfil" style="display: none;"></label>
+            <input type="file" id="foto-perfil" accept="image/*" hidden>
+
+            <h1>Junio Henrique</h1>
+        </div>
+
+        <section class="informacoes">
+            <h2>Informações pessoais</h2>
+
+            <div class="campo">
+                <label>Nome completo</label>
+                <input type="text" name="nome" placeholder="Digite seu nome completo" required>
+            </div>
+
+            <div class="campo">
+                <label>Telefone</label>
+                <input type="text" name="Telefone" placeholder="Digite seu telefone" required>
+            </div>
+
+            <div class="campo">
+                <label>Cidade</label>
+                <input type="text" name="Cidade" placeholder="Digite sua Cidade" required>
+            </div>
+
+            <div class="botoes">
+                <button id="editar">Atualizar</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p>Henry's Store &copy; 2026 &mdash; Todos os direitos reservados.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+
+</body>
+    
